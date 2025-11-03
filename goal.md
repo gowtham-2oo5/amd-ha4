@@ -1,0 +1,1 @@
+Implement Firestore jobs CRUD with rules that let creators have full access and assignees update status only, support offline mode with queued writes and conflict resolution on sync.
